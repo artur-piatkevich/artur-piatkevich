@@ -1,8 +1,10 @@
 # Artur Piatkevich
 
-I'm a final-year high school student who builds games in Fortnite (an online game that lets players build and publish their own games inside it) and writes the code behind them. Since October 2023, I have published 52 maps, and together they have been played for about 1.2 billion minutes. I founded my own studio, M1ce, and I’m co-founder and lead developer at HMOS, which published Kick a Lucky Rot, Escape Prison for Brainrots, and Infinite Pillars. Before that, I co-founded smutistudio as its lead developer.
+I’m Artur, a final-year high school student. I started making Fortnite maps in 2023. Since then I’ve published 52 maps with about 1.2 billion minutes of playtime between them.
 
-I have been writing the code for my maps since 2023. Everything here comes from those map projects, and I moved it to GitHub in October 2026 together with the data and tools around it.
+I founded M1ce and co-founded HMOS, where I’m the lead developer. Our maps include Kick a Lucky Rot, Escape Prison for Brainrots and Infinite Pillars. Before HMOS, I co-founded smutistudio and led development there.
+
+I moved examples from my map projects to GitHub in October 2026. If you’re curious about what happens after a map goes live, start with [the Escape Prison launch](https://github.com/artur-piatkevich/escape-prison-postmortem). It shows what went wrong and how the code changed.
 
 - Highest peak: **66,671 players** online at once on Winter Gun Game
 - Most played map: **Kick a Lucky Rot**, 687 million minutes and 391,100 favorites
